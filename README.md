@@ -2,7 +2,7 @@
 
 A free, single-file certification exam simulator for Anthropic's five Claude certification tracks—running completely in your browser with no account, server, or tracking.
 
-**Live App:** [https://<your-username>.github.io/claudeprep/](https://<your-username>.github.io/claudeprep/)
+**Live App:** [[https://<your-username>.github.io/claudeprep/](https://<your-username>.github.io/claudeprep/)](https://thisisrohitsoni.github.io/claudeprep/)
 
 ## Question Bank (1,850 Total)
 
